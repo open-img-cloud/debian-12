@@ -22,8 +22,8 @@
 
 Debian 12 "bookworm" cloud image (qcow2) for **OpenStack** and **Proxmox**: the official Debian
 `generic` image, verified, made ready for both clouds with the same rules as every
-[openimages.cloud](https://openimages.cloud) image, signed with Sigstore cosign and boot-tested
-on a real OpenStack before it is published.
+[openimages.cloud](https://openimages.cloud) image, signed with Sigstore cosign and boot-tested on a
+real OpenStack before it becomes the `latest/` version.
 
 ## At a glance
 
